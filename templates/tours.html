@@ -1,0 +1,17 @@
+{% extends "base.html" %} {% block title %}Тури{% endblock %} {% block body %}
+{% include "header.html" %}
+<main>
+    <div class="container">
+        <div class="tourContainer"></div>
+    </div>
+</main>
+<template id="tourTemplate">
+    <div class="tourCover">
+        <div class="tourTitle">
+            <p></p>
+            <img src="" alt="">
+        </div>
+    </div>
+</template>
+<script src={{url_for("static", filename="loadTours.js")}}></script>
+{% endblock %}

@@ -55,3 +55,42 @@ main {
   min-height: 100vh;
   padding-top: 150px;
 }
+
+.tourCover {
+  width: 200px;
+  height: 200px;
+  background-color: yellow;
+  display: flex;
+  align-items: flex-end;
+  background-position: center;
+  background-size: cover;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tourTitle {
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.74);
+
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.tourTitle p {
+  color: white;
+  font-family: sans-serif;
+  font-weight: 700;
+}
+
+.tourTitle img {
+  width: 40px;
+}
+
+.tourContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 200px);
+  gap: 20px;
+  justify-content: center;
+}
