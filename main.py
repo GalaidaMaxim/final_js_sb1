@@ -9,7 +9,12 @@ def main():
 
 @app.route("/tours")
 def tours():
-    return render_template("tours.html")
+    return render_template("/tours.html")
+
+@app.route("/countryes")
+def countryes():
+    return render_template("/countryes.html")
+    
 
 @app.route("/images/<path:filename>")
 def images(filename):

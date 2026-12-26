@@ -94,3 +94,11 @@ main {
   gap: 20px;
   justify-content: center;
 }
+
+.map {
+  background-image: url("/images/map.webp");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  height: 600px;
+}

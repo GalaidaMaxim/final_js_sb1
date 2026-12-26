@@ -1,6 +1,6 @@
 import sqlite3
 
-db = sqlite3.connect("./database")
+db = sqlite3.connect("./database",  check_same_thread=False)
 
 def getRegions():
     cursor = db.cursor()
