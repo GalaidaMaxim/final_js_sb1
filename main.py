@@ -1,4 +1,5 @@
-from flask import Flask, render_template, url_for, send_from_directory
+from flask import Flask, render_template, url_for, send_from_directory, jsonify
+from dbActions import getRegions
 
 app = Flask(__name__)
 
@@ -14,6 +15,9 @@ def tours():
 def images(filename):
     return send_from_directory("images", filename)
 
+@app.route("/regions")
+def regions():
+    return jsonify(getRegions())
 
 
 
